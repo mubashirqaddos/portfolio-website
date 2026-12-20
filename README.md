@@ -2,6 +2,8 @@
 
 Live site: https://mubashirqaddos.vercel.app
 
+![Portfolio homepage](docs/homepage.png)
+
 Portfolio of Mubashir Qaddos, AI Automation Engineer and AI Agents Developer. The site is problem first: it shows how manual, repetitive business work becomes a working AI or automation system.
 
 ## What is inside

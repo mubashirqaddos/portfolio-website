@@ -186,7 +186,7 @@ def footer():
   <span class="visit-counter" id="visitCounter" title="Total visits since this counter was added" hidden></span>
   <nav aria-label="Footer">
     <a href="/#work">Work</a><a href="/#services">Services</a><a href="/#guides">Guides</a><a href="/about/">About</a><a href="/#pricing">Pricing</a>
-    <a href="https://www.linkedin.com/in/mubashirqaddos" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/mubashirqaddos" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/mubashirqaddos" target="_blank" rel="noopener">GitHub</a>
   </nav>
 </div></footer>"""
 
@@ -677,7 +677,7 @@ def build_pages():
              "provider": {"@id": SITE_URL + "/#person"}, "areaServed": "Worldwide"},
             {"@type": "Person", "@id": SITE_URL + "/#person", "name": "Mubashir Qaddos",
              "jobTitle": "AI Automation Engineer & AI Agents Developer", "url": SITE_URL + "/",
-             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos"]},
+             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos", "https://github.com/mubashirqaddos"]},
             breadcrumb_schema(crumbs_items),
             faq_schema(svc["faqs"]),
         ]
@@ -705,7 +705,7 @@ def build_pages():
              "datePublished": "2026-12-19", "dateModified": "2026-12-19"},
             {"@type": "Person", "@id": SITE_URL + "/#person", "name": "Mubashir Qaddos",
              "jobTitle": "AI Automation Engineer & AI Agents Developer", "url": SITE_URL + "/",
-             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos"]},
+             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos", "https://github.com/mubashirqaddos"]},
             breadcrumb_schema(crumbs_items),
         ]
         out = OUT / "work" / case["slug"] / "index.html"
@@ -730,7 +730,7 @@ def build_pages():
              "datePublished": "2026-12-19", "dateModified": "2026-12-19"},
             {"@type": "Person", "@id": SITE_URL + "/#person", "name": "Mubashir Qaddos",
              "jobTitle": "AI Automation Engineer & AI Agents Developer", "url": SITE_URL + "/",
-             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos"]},
+             "sameAs": ["https://www.linkedin.com/in/mubashirqaddos", "https://github.com/mubashirqaddos"]},
             breadcrumb_schema(crumbs_items),
             faq_schema(guide["faqs"]),
         ]
@@ -780,7 +780,7 @@ def build_pages():
          "url": SITE_URL + "/", "email": "mailto:mubashirqaddos700@gmail.com",
          "address": {"@type": "PostalAddress", "addressLocality": "Sargodha", "addressCountry": "PK"},
          "knowsLanguage": ["en", "ur", "pa"],
-         "sameAs": ["https://www.linkedin.com/in/mubashirqaddos"]},
+         "sameAs": ["https://www.linkedin.com/in/mubashirqaddos", "https://github.com/mubashirqaddos"]},
         breadcrumb_schema(crumbs_items),
     ]
     out = OUT / "about" / "index.html"

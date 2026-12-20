@@ -28,4 +28,5 @@ The root files are the deployable website. The `source` folder contains the Pyth
 
 - Portfolio: https://mubashirqaddos.vercel.app
 - LinkedIn: https://www.linkedin.com/in/mubashirqaddos
+- GitHub: https://github.com/mubashirqaddos
 - Book a call: https://calendly.com/mubashirqaddos700/free-intro-call

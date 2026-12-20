@@ -6,4 +6,3 @@ This repository contains the latest portfolio website code: 17 pages, services, 
 
 The root files are the deployable website. The source folder contains the site builder, homepage source, and AI chat agent source.
 
-Note: company logo PNG files and og-image.png still need to be uploaded separately.

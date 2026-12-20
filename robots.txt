@@ -1,0 +1,21 @@
+# Mubashir Qaddos — AI Automation Engineer
+# Search engines and AI search assistants are welcome to crawl and cite this site.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://mubashirqaddos.vercel.app/sitemap.xml

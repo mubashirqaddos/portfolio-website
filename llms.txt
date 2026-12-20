@@ -1,0 +1,49 @@
+# Mubashir Qaddos — AI Automation Engineer & AI Agents Developer
+
+> Mubashir Qaddos is an AI Automation Engineer based in Sargodha, Pakistan, working remotely worldwide. He understands a business's manual, repetitive work and builds AI agents and workflow systems that automate it. The problem comes first; the tool is chosen to fit.
+
+## What he automates
+- Operations: email triage, document drafting, data monitoring, reporting, copy-paste between tools
+- Leads: instant lead replies, qualification, follow-up and CRM pipeline updates
+- Customer support: AI voice and WhatsApp agents, knowledge (RAG) chatbots trained on business documents
+- Appointments: AI receptionist that answers calls/messages, checks the calendar and books
+
+## Systems he has built
+- Maldives Tender Monitor: daily scraping of 10 sites, AI categorisation, duplicate detection, dashboards and subscriber email alerts
+- Placidway knowledge chatbot: RAG assistant answering from business knowledge
+- Her Frequency: end-to-end AI media production pipeline with five interconnected workflows
+- Human-in-the-loop AI email automation on Microsoft 365 Outlook
+- AI lead follow-up agent: replies, qualification, intent detection, CRM updates
+- AI voice booking agent and WhatsApp restaurant assistant
+- WhatsApp-triggered document drafting pipeline producing Word/PDF in under 7 minutes
+
+## Working with him
+- Fixed-scope automation pilot from $499, quoted to scope
+- Ongoing automation partner at $20/hour
+- Systems are built inside the client's own accounts, with documentation, error handling and human approval where it matters
+- Open to remote AI Automation Engineer / AI Implementer roles and select client projects
+- Languages: English, Urdu, Punjabi
+
+## Links
+- Website: https://mubashirqaddos.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mubashirqaddos
+- Email: mubashirqaddos700@gmail.com
+
+## Pages
+- https://mubashirqaddos.vercel.app/
+- https://mubashirqaddos.vercel.app/services/ai-receptionist/
+- https://mubashirqaddos.vercel.app/services/lead-follow-up-automation/
+- https://mubashirqaddos.vercel.app/services/customer-support-chatbot/
+- https://mubashirqaddos.vercel.app/services/operations-automation/
+- https://mubashirqaddos.vercel.app/work/maldives-tender-monitor/
+- https://mubashirqaddos.vercel.app/work/placidway-knowledge-chatbot/
+- https://mubashirqaddos.vercel.app/work/her-frequency-ai-media-system/
+- https://mubashirqaddos.vercel.app/work/ai-email-automation/
+- https://mubashirqaddos.vercel.app/work/ai-lead-follow-up-agent/
+- https://mubashirqaddos.vercel.app/work/ai-voice-booking-agent/
+- https://mubashirqaddos.vercel.app/work/whatsapp-restaurant-assistant/
+- https://mubashirqaddos.vercel.app/work/ai-document-drafting-pipeline/
+- https://mubashirqaddos.vercel.app/guides/ai-receptionist-cost-and-setup/
+- https://mubashirqaddos.vercel.app/guides/whatsapp-customer-support-automation/
+- https://mubashirqaddos.vercel.app/guides/lead-follow-up-automation-checklist/
+- https://mubashirqaddos.vercel.app/about/

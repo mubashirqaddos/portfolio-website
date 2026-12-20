@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('mq-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312241b'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' fill='%237fe3bb' text-anchor='middle'%3EMQ%3C/text%3E%3C/svg%3E">
+<title>AI Customer Support Chatbot (RAG) — Mubashir Qaddos</title>
+<meta name="description" content="Knowledge chatbot trained on your documents that answers customer questions accurately, with source-grounded replies and honest handovers.">
+<meta name="author" content="Mubashir Qaddos">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://mubashirqaddos.vercel.app/services/customer-support-chatbot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mubashir Qaddos">
+<meta property="og:title" content="AI Customer Support Chatbot (RAG) — Mubashir Qaddos">
+<meta property="og:description" content="Knowledge chatbot trained on your documents that answers customer questions accurately, with source-grounded replies and honest handovers.">
+<meta property="og:url" content="https://mubashirqaddos.vercel.app/services/customer-support-chatbot/">
+<meta property="og:image" content="https://mubashirqaddos.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Customer Support Chatbot (RAG) — Mubashir Qaddos">
+<meta name="twitter:description" content="Knowledge chatbot trained on your documents that answers customer questions accurately, with source-grounded replies and honest handovers.">
+<meta name="twitter:image" content="https://mubashirqaddos.vercel.app/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "AI Customer Support Chatbot (RAG)",
+      "description": "Knowledge chatbot trained on your documents that answers customer questions accurately, with source-grounded replies and honest handovers.",
+      "url": "https://mubashirqaddos.vercel.app/services/customer-support-chatbot/",
+      "provider": {
+        "@id": "https://mubashirqaddos.vercel.app/#person"
+      },
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mubashirqaddos.vercel.app/#person",
+      "name": "Mubashir Qaddos",
+      "jobTitle": "AI Automation Engineer & AI Agents Developer",
+      "url": "https://mubashirqaddos.vercel.app/",
+      "sameAs": [
+        "https://www.linkedin.com/in/mubashirqaddos"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mubashirqaddos.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://mubashirqaddos.vercel.app/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A support chatbot that answers from your own kno"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will it make up answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The system is built to answer from your retrieved documents and to say when it does not know, then hand over to a human. Accuracy testing against your real questions is part of the build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if our documents change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The knowledge pipeline is designed to be refreshed, so updated documents flow into the chatbot without rebuilding it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it work on WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The same knowledge system can be deployed on your website, WhatsApp or an internal channel, depending on where your customers ask questions."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="mark">MQ</span><span>Mubashir Qaddos<small>AI Automation Engineer</small></span></a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark theme" title="Dark / light theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="/#work">Work</a><a href="/#services">Services</a><a href="/about/">About</a>
+      <a href="/#pricing">Pricing</a>
+      <a class="btn btn-primary btn-small" href="/#contact" style="margin-left:10px">Start a project</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap"><p class="crumbs"><a href="/">Home</a> › <a href="/#services">Services</a> › A support chatbot that answers from your own kno</p></div>
+<div class="wrap page-hero"><p class="kicker">Service</p><h1>A support chatbot that answers from your own knowledge</h1><p class="lede"><strong>A knowledge chatbot (RAG) answers customer and staff questions using your own documents, FAQs and product data, and says so when it does not know.</strong> I build these for support-heavy teams answering the same questions every day, on your website, WhatsApp or internally.</p></div>
+<div class="wrap"><div class="article">
+<h2>The problem it solves</h2>
+<p>Support teams spend most of their day on repeat questions: pricing, policies, how something works, where an order is. The answers already exist in your documents and website, but customers cannot find them and staff keep retyping them.</p>
+<p>A retrieval-based chatbot closes that gap. It reads your knowledge, answers in seconds with the source behind the answer, and escalates to a human when the question is outside what it knows.</p>
+<h2>What I build</h2>
+<ul>
+<li><strong>Knowledge ingestion</strong> from your documents, FAQs, website and product data, kept up to date.</li>
+<li><strong>Source-grounded answers</strong> designed to avoid made-up facts, with honest "I don't know" behaviour.</li>
+<li><strong>Deployment</strong> where your customers already are: website, WhatsApp or an internal tool.</li>
+<li><strong>Conversation logs</strong> so you see what people actually ask and where your documentation has gaps.</li>
+<li><strong>Human escalation</strong> with context when a person is needed.</li>
+</ul>
+<h2>How it works</h2>
+<p>We start by auditing the questions your team gets most and the documents that answer them. I build the retrieval pipeline and chat experience around that, test it against real questions, and tune it until the answers are accurate and the handovers are clean. You own the accounts, the data and the documentation.</p>
+<h2>Proof</h2>
+<p>See the <a href="/work/placidway-knowledge-chatbot/">Placidway knowledge chatbot case study</a>, a RAG assistant answering from business knowledge.</p>
+
+<h2>Common questions</h2><div class="faq"><details><summary>Will it make up answers?</summary><p>The system is built to answer from your retrieved documents and to say when it does not know, then hand over to a human. Accuracy testing against your real questions is part of the build.</p></details><details><summary>What if our documents change?</summary><p>The knowledge pipeline is designed to be refreshed, so updated documents flow into the chatbot without rebuilding it.</p></details><details><summary>Can it work on WhatsApp?</summary><p>Yes. The same knowledge system can be deployed on your website, WhatsApp or an internal channel, depending on where your customers ask questions.</p></details></div>
+<div class="factbox"><p><strong>Have a manual process eating your team's hours?</strong>
+<a href="https://calendly.com/mubashirqaddos700/free-intro-call" target="_blank" rel="noopener">Book a free intro call</a>
+or send a few lines about it to <a href="mailto:mubashirqaddos700@gmail.com">mubashirqaddos700@gmail.com</a>.
+I will reply with whether it is a fit, what I would build, and a fixed quote.
+Fixed-scope pilots start from $499; ongoing automation support is $20/hour.</p></div>
+<h2>Related</h2><div class="related"><a href="/work/placidway-knowledge-chatbot/"><b>Placidway Knowledge Chatbot</b><span>Case study: RAG assistant answering from business knowledge</span></a><a href="/services/ai-receptionist/"><b>AI receptionist</b><span>Voice and WhatsApp booking around the clock</span></a><a href="/services/operations-automation/"><b>Operations automation</b><span>Automate the back-office work behind support</span></a></div>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Mubashir Qaddos · Sargodha, Pakistan · Working worldwide</span>
+  <span class="visit-counter" id="visitCounter" title="Total visits since this counter was added" hidden></span>
+  <nav aria-label="Footer">
+    <a href="/#work">Work</a><a href="/#services">Services</a><a href="/#guides">Guides</a><a href="/about/">About</a><a href="/#pricing">Pricing</a>
+    <a href="https://www.linkedin.com/in/mubashirqaddos" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

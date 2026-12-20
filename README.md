@@ -2,7 +2,7 @@
 
 Live site: https://mubashirqaddos.vercel.app
 
-Portfolio of Mubashir Qaddos, AI Automation Engineer and AI Agents Developer, founder of MQ Automation. The site is problem first: it shows how manual, repetitive business work becomes a working AI or automation system.
+Portfolio of Mubashir Qaddos, AI Automation Engineer and AI Agents Developer. The site is problem first: it shows how manual, repetitive business work becomes a working AI or automation system.
 
 ## What is inside
 
